@@ -10,8 +10,8 @@
   "url": "https://github.com/rrak69122-hash/rakdm-releases/releases/latest/download/RakDM-Setup-2.2.0.exe",
   "linux": {
     "file": "rakdm_2.2.0_all.deb",
-    "sha256": "122a666ee55a3e869154c57499e4d3e7e3208e73aba2646634e678a4877cacf5",
+    "sha256": "3b2ebfc82e8c97afdead6f0de3f636b6898e6879e87347a4cb7a72a3e5a17adb",
     "url": "https://github.com/rrak69122-hash/rakdm-releases/releases/latest/download/rakdm_2.2.0_all.deb"
   },
-  "sig": "zfZh8cLK54GsfVXY0mfBpOkj1gGIRrcsDEMNUpIccCwIxdrcqPN2PtWa2qiOoNcVgDFEvOEJaHMfPkTaaoFnDg=="
+  "sig": "rwr1b5bJYudrnUfSGUr/oVomHlvkWUTZMaTFr/6UCw08ge/LepuKcfvlLZgNRPiKRANudOoFSiBbUdugJXkDBA=="
 }
