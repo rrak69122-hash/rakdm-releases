@@ -1,17 +1,16 @@
 {
-  "version": "2.2.0",
+  "version": "2.2.1",
   "notes": {
-    "fr": "Torrents : liens magnet et fichiers .torrent, en un clic, avec choix des fichiers (le partage s'arrête dès la fin). Statuts WhatsApp récupérés depuis un téléphone Android branché en USB. Vidéos réservées aux connectés (Facebook, Instagram, LinkedIn…) via le bouton du navigateur. 30 sites vidéo de plus reconnus (BBC, arte, PeerTube, archive.org…). Messages clairs quand un site bloque, change ou demande d'être connecté. Outils vérifiés par empreinte. Pour Netflix et les services protégés : renvoi vers leur application officielle. Diagnostic de connexion réparé.",
-    "en": "Torrents: magnet links and .torrent files, in one click, with file selection (sharing stops as soon as it's done). WhatsApp statuses retrieved from an Android phone plugged in by USB. Sign-in-only videos (Facebook, Instagram, LinkedIn…) through the browser button. 30 more video sites recognized (BBC, arte, PeerTube, archive.org…). Clear messages when a site blocks, changes or requires signing in. Tools verified by checksum. For Netflix and protected services: a pointer to their official app. Connection diagnostics fixed.",
-    "ar": "التورنت: روابط magnet وملفات ‎.torrent بنقرة واحدة، مع اختيار الملفات (تتوقف المشاركة فور الانتهاء). استرجاع حالات واتساب من هاتف أندرويد موصول بكابل USB. فيديوهات المستخدمين المسجّلين فقط (فيسبوك، إنستغرام، لينكدإن…) عبر زر المتصفح. التعرّف على 30 موقع فيديو إضافيًا (BBC، arte، PeerTube، archive.org…). رسائل واضحة عندما يحظر موقع ما التنزيل أو يتغيّر أو يطلب تسجيل الدخول. التحقق من الأدوات ببصمتها. لنتفليكس والخدمات المحمية: إحالة إلى تطبيقها الرسمي. إصلاح تشخيص الاتصال."
+    "fr": "Mode sombre réparé (Windows et Linux) avec palette de couleurs retravaillée pour un contraste plus net et agréable. Bouton « Torrent » désormais visible directement dans la barre d'outils. Mises à jour automatiques sur GitHub (Windows et Ubuntu/Linux). Extension navigateur améliorée (plus de téléchargement en double, prise en charge Firefox et Microsoft Edge).",
+    "en": "Fixed dark mode switch bug (Windows and Linux) with a refined, higher-contrast color palette. Dedicated \"Torrent\" button now directly visible in the main toolbar. Automatic updates via GitHub (Windows and Ubuntu/Linux). Improved browser extension (no duplicate browser downloads, Firefox and Microsoft Edge support).",
+    "ar": "إصلاح خلل الوضع الداكن (ويندوز ولينكس) مع تحسين الألوان والتباين لراحة أكبر للعين. زر «تورنت» ظاهر مباشرة في شريط الأدوات الرئيسي. تحديثات تلقائية عبر GitHub لويندوز وأوبونتو/لينكس. تحسين إضافة المتصفح (منع التنزيل المزدوج ودعم Firefox وMicrosoft Edge)."
   },
-  "file": "RakDM-Setup-2.2.0.exe",
-  "sha256": "8efd944ca4996a6ccd1130555348add656d2320c0d12d208365133f2b0bda05c",
-  "url": "https://github.com/rrak69122-hash/rakdm-releases/releases/latest/download/RakDM-Setup-2.2.0.exe",
   "linux": {
-    "file": "rakdm_2.2.0_all.deb",
-    "sha256": "3b2ebfc82e8c97afdead6f0de3f636b6898e6879e87347a4cb7a72a3e5a17adb",
-    "url": "https://github.com/rrak69122-hash/rakdm-releases/releases/latest/download/rakdm_2.2.0_all.deb"
+    "file": "rakdm_2.2.1_all.deb",
+    "sha256": "acb73945b23756e04355d4af5c87121b8992760d6a6f1e1ba9b3a333f0a65c35",
+    "url": "https://github.com/rrak69122-hash/rakdm-releases/releases/latest/download/rakdm_2.2.1_all.deb"
   },
-  "sig": "rwr1b5bJYudrnUfSGUr/oVomHlvkWUTZMaTFr/6UCw08ge/LepuKcfvlLZgNRPiKRANudOoFSiBbUdugJXkDBA=="
+  "file": "rakdm_2.2.1_all.deb",
+  "sha256": "acb73945b23756e04355d4af5c87121b8992760d6a6f1e1ba9b3a333f0a65c35",
+  "sig": "rKZvJTYf6UpmIDdoXh2jEuTpHJtREk/WcCjOqi/RZO3fGBX+N5BX4y+z8aThqtjmXEwM2dCB+jKLfr8ONuCyDg=="
 }
