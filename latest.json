@@ -1,0 +1,17 @@
+{
+  "version": "2.2.0",
+  "notes": {
+    "fr": "Torrents : liens magnet et fichiers .torrent, en un clic, avec choix des fichiers (le partage s'arrête dès la fin). Statuts WhatsApp récupérés depuis un téléphone Android branché en USB. Vidéos réservées aux connectés (Facebook, Instagram, LinkedIn…) via le bouton du navigateur. 30 sites vidéo de plus reconnus (BBC, arte, PeerTube, archive.org…). Messages clairs quand un site bloque, change ou demande d'être connecté. Outils vérifiés par empreinte. Pour Netflix et les services protégés : renvoi vers leur application officielle. Diagnostic de connexion réparé.",
+    "en": "Torrents: magnet links and .torrent files, in one click, with file selection (sharing stops as soon as it's done). WhatsApp statuses retrieved from an Android phone plugged in by USB. Sign-in-only videos (Facebook, Instagram, LinkedIn…) through the browser button. 30 more video sites recognized (BBC, arte, PeerTube, archive.org…). Clear messages when a site blocks, changes or requires signing in. Tools verified by checksum. For Netflix and protected services: a pointer to their official app. Connection diagnostics fixed.",
+    "ar": "التورنت: روابط magnet وملفات ‎.torrent بنقرة واحدة، مع اختيار الملفات (تتوقف المشاركة فور الانتهاء). استرجاع حالات واتساب من هاتف أندرويد موصول بكابل USB. فيديوهات المستخدمين المسجّلين فقط (فيسبوك، إنستغرام، لينكدإن…) عبر زر المتصفح. التعرّف على 30 موقع فيديو إضافيًا (BBC، arte، PeerTube، archive.org…). رسائل واضحة عندما يحظر موقع ما التنزيل أو يتغيّر أو يطلب تسجيل الدخول. التحقق من الأدوات ببصمتها. لنتفليكس والخدمات المحمية: إحالة إلى تطبيقها الرسمي. إصلاح تشخيص الاتصال."
+  },
+  "file": "RakDM-Setup-2.2.0.exe",
+  "sha256": "8efd944ca4996a6ccd1130555348add656d2320c0d12d208365133f2b0bda05c",
+  "url": "https://github.com/rrak69122-hash/rakdm-releases/releases/latest/download/RakDM-Setup-2.2.0.exe",
+  "linux": {
+    "file": "rakdm_2.2.0_all.deb",
+    "sha256": "122a666ee55a3e869154c57499e4d3e7e3208e73aba2646634e678a4877cacf5",
+    "url": "https://github.com/rrak69122-hash/rakdm-releases/releases/latest/download/rakdm_2.2.0_all.deb"
+  },
+  "sig": "zfZh8cLK54GsfVXY0mfBpOkj1gGIRrcsDEMNUpIccCwIxdrcqPN2PtWa2qiOoNcVgDFEvOEJaHMfPkTaaoFnDg=="
+}
