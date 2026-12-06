@@ -1,16 +1,16 @@
 {
-  "version": "2.2.1",
+  "version": "2.3.0",
   "notes": {
-    "fr": "Mode sombre réparé (Windows et Linux) avec palette de couleurs retravaillée pour un contraste plus net et agréable. Bouton « Torrent » désormais visible directement dans la barre d'outils. Mises à jour automatiques sur GitHub (Windows et Ubuntu/Linux). Extension navigateur améliorée (plus de téléchargement en double, prise en charge Firefox et Microsoft Edge).",
-    "en": "Fixed dark mode switch bug (Windows and Linux) with a refined, higher-contrast color palette. Dedicated \"Torrent\" button now directly visible in the main toolbar. Automatic updates via GitHub (Windows and Ubuntu/Linux). Improved browser extension (no duplicate browser downloads, Firefox and Microsoft Edge support).",
-    "ar": "إصلاح خلل الوضع الداكن (ويندوز ولينكس) مع تحسين الألوان والتباين لراحة أكبر للعين. زر «تورنت» ظاهر مباشرة في شريط الأدوات الرئيسي. تحديثات تلقائية عبر GitHub لويندوز وأوبونتو/لينكس. تحسين إضافة المتصفح (منع التنزيل المزدوج ودعم Firefox وMicrosoft Edge)."
+    "fr": "Nouveau mini-panneau dans l'extension navigateur (clair/sombre, interrupteur ON/OFF, téléchargements en direct avec pause/reprise, détection vidéo en 1 clic et ouverture de RakDM). Priorité haute/normale et monter/descendre au clic droit dans la file. Fenêtre animée lors de la recherche de mises à jour. Support Proxy (HTTP et SOCKS5) dans les paramètres et meilleure résistance aux coupures réseau. Installation automatique de l'extension sur Firefox et Microsoft Edge.",
+    "en": "New browser extension popup dashboard (light/dark theme, ON/OFF toggle, live downloads with pause/resume, 1-click tab video detection, and Open RakDM button). High/normal priority and move up/down in the right-click queue menu. Animated spinner dialog when checking for updates. Proxy support (HTTP and SOCKS5) in settings and stronger resilience on unstable connections. Automatic extension installation for Firefox and Microsoft Edge.",
+    "ar": "لوحة منبثقة جديدة لإضافة المتصفح (وضع فاتح/داكن، مفتاح تشغيل/إيقاف، متابعة التنزيلات مباشرة مع الإيقاف والاستئناف، اكتشاف الفيديو بنقرة واحدة وزر فتح RakDM). أولوية عالية/عادية وتحريك لأعلى/لأسفل في قائمة الانتظار. نافذة متحركة عند البحث عن التحديثات. دعم الوكيل Proxy (HTTP وSOCKS5) في الإعدادات ومقاومة أفضل لانقطاع الشبكة. تثبيت تلقائي للإضافة على Firefox وMicrosoft Edge."
   },
   "linux": {
-    "file": "rakdm_2.2.1_all.deb",
-    "sha256": "acb73945b23756e04355d4af5c87121b8992760d6a6f1e1ba9b3a333f0a65c35",
-    "url": "https://github.com/rrak69122-hash/rakdm-releases/releases/latest/download/rakdm_2.2.1_all.deb"
+    "file": "rakdm_2.3.0_all.deb",
+    "sha256": "55250303de32adde24e8421e804d0af9e3a9311735a14fea49794c3c003c0cf5",
+    "url": "https://github.com/rrak69122-hash/rakdm-releases/releases/latest/download/rakdm_2.3.0_all.deb"
   },
-  "file": "rakdm_2.2.1_all.deb",
-  "sha256": "acb73945b23756e04355d4af5c87121b8992760d6a6f1e1ba9b3a333f0a65c35",
-  "sig": "rKZvJTYf6UpmIDdoXh2jEuTpHJtREk/WcCjOqi/RZO3fGBX+N5BX4y+z8aThqtjmXEwM2dCB+jKLfr8ONuCyDg=="
+  "file": "rakdm_2.3.0_all.deb",
+  "sha256": "55250303de32adde24e8421e804d0af9e3a9311735a14fea49794c3c003c0cf5",
+  "sig": "r5NtksNf9tnc+8HgB73O0yFGd9sgIy1wSyyeSVTS39NhGknd/PvTv1zIYuWxmCKSBNZxhNEgxRFpgLgXwIeAAg=="
 }
