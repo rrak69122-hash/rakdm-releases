@@ -1,16 +1,16 @@
 {
-  "version": "2.3.0",
+  "version": "2.3.1",
   "notes": {
-    "fr": "Nouveau mini-panneau dans l'extension navigateur (clair/sombre, interrupteur ON/OFF, téléchargements en direct avec pause/reprise, détection vidéo en 1 clic et ouverture de RakDM). Priorité haute/normale et monter/descendre au clic droit dans la file. Fenêtre animée lors de la recherche de mises à jour. Support Proxy (HTTP et SOCKS5) dans les paramètres et meilleure résistance aux coupures réseau. Installation automatique de l'extension sur Firefox et Microsoft Edge.",
-    "en": "New browser extension popup dashboard (light/dark theme, ON/OFF toggle, live downloads with pause/resume, 1-click tab video detection, and Open RakDM button). High/normal priority and move up/down in the right-click queue menu. Animated spinner dialog when checking for updates. Proxy support (HTTP and SOCKS5) in settings and stronger resilience on unstable connections. Automatic extension installation for Firefox and Microsoft Edge.",
-    "ar": "لوحة منبثقة جديدة لإضافة المتصفح (وضع فاتح/داكن، مفتاح تشغيل/إيقاف، متابعة التنزيلات مباشرة مع الإيقاف والاستئناف، اكتشاف الفيديو بنقرة واحدة وزر فتح RakDM). أولوية عالية/عادية وتحريك لأعلى/لأسفل في قائمة الانتظار. نافذة متحركة عند البحث عن التحديثات. دعم الوكيل Proxy (HTTP وSOCKS5) في الإعدادات ومقاومة أفضل لانقطاع الشبكة. تثبيت تلقائي للإضافة على Firefox وMicrosoft Edge."
+    "fr": "Correction définitive du double téléchargement (navigateur + RakDM en même temps) sur Firefox, Brave, Edge et Chrome : suppression de la mise en pause prématurée qui empêchait Firefox d'annuler le transfert réseau interne, vérification multi-passes de l'arrêt côté navigateur et distinction stricte du bouton « Laisser le navigateur ».",
+    "en": "Definitive fix for simultaneous double downloads (browser + RakDM) on Firefox, Brave, Edge, and Chrome: removed the premature pause that prevented Firefox from aborting its internal network stream, added multi-pass browser download cancellation, and restricted browser fallback strictly to 'Leave to browser'.",
+    "ar": "إصلاح نهائي لمشكلة التنزيل المزدوج (المتصفح وRakDM في نفس الوقت) على Firefox وBrave وEdge وChrome: إزالة الإيقاف المؤقت المبكر الذي كان يمنع Firefox من إلغاء الاتصال الداخلي، وتأكيد إلغاء تنزيل المتصفح على عدة مراحل، وحصر إعادة التنزيل في المتصفح بزر «ترك للمتصفح» فقط."
   },
   "linux": {
-    "file": "rakdm_2.3.0_all.deb",
-    "sha256": "55250303de32adde24e8421e804d0af9e3a9311735a14fea49794c3c003c0cf5",
-    "url": "https://github.com/rrak69122-hash/rakdm-releases/releases/latest/download/rakdm_2.3.0_all.deb"
+    "file": "rakdm_2.3.1_all.deb",
+    "sha256": "1a7d2bc41d5b03411d268853e2fce12ed2144052807327870fb704a7fbbf73ac",
+    "url": "https://github.com/rrak69122-hash/rakdm-releases/releases/latest/download/rakdm_2.3.1_all.deb"
   },
-  "file": "rakdm_2.3.0_all.deb",
-  "sha256": "55250303de32adde24e8421e804d0af9e3a9311735a14fea49794c3c003c0cf5",
-  "sig": "r5NtksNf9tnc+8HgB73O0yFGd9sgIy1wSyyeSVTS39NhGknd/PvTv1zIYuWxmCKSBNZxhNEgxRFpgLgXwIeAAg=="
+  "file": "rakdm_2.3.1_all.deb",
+  "sha256": "1a7d2bc41d5b03411d268853e2fce12ed2144052807327870fb704a7fbbf73ac",
+  "sig": "84qU+BwWrpkDFai/nc1oqVMMQi8pULXfszy/8fmh//xGIPVQ1YGOGxvF+MPTegHZ07UD1DQS913sBbXCPlnrDQ=="
 }
